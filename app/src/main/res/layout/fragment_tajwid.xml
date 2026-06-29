@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/clay_bg_main"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Belajar Tajwid"
+            android:textAlignment="center"
+            android:textColor="@color/clay_text"
+            android:textSize="28sp"
+            android:textStyle="bold" android:stateListAnimator="@null"
+            android:layout_marginBottom="32dp"
+            android:contentDescription="Halaman Belajar Tajwid. Pilih materi tajwid di bawah ini."
+            android:focusable="true"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_tajwid_izhar"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginBottom="16dp"
+            android:text="Hukum Izhar"
+            android:textSize="20sp"
+            android:textColor="@color/clay_text"
+            android:background="@drawable/bg_clay_button_green"
+            android:contentDescription="Hukum Izhar. Ketuk dua kali untuk mendengarkan materi Izhar." />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_tajwid_idgham"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginBottom="16dp"
+            android:text="Hukum Idgham"
+            android:textSize="20sp"
+            android:textColor="@color/clay_text"
+            android:background="@drawable/bg_clay_button_green"
+            android:contentDescription="Hukum Idgham. Ketuk dua kali untuk mendengarkan materi Idgham." />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_tajwid_ikhfa"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginBottom="16dp"
+            android:text="Hukum Ikhfa"
+            android:textSize="20sp"
+            android:textColor="@color/clay_text"
+            android:background="@drawable/bg_clay_button_green"
+            android:contentDescription="Hukum Ikhfa. Ketuk dua kali untuk mendengarkan materi Ikhfa." />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_tajwid_iqlab"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginBottom="16dp"
+            android:text="Hukum Iqlab"
+            android:textSize="20sp"
+            android:textColor="@color/clay_text"
+            android:background="@drawable/bg_clay_button_green"
+            android:contentDescription="Hukum Iqlab. Ketuk dua kali untuk mendengarkan materi Iqlab." />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_tajwid_mad"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginBottom="16dp"
+            android:text="Hukum Mad"
+            android:textSize="20sp"
+            android:textColor="@color/clay_text"
+            android:background="@drawable/bg_clay_button_green"
+            android:contentDescription="Hukum Mad. Ketuk dua kali untuk mendengarkan materi Mad." />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_tajwid_qalqalah"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginBottom="32dp"
+            android:text="Hukum Qalqalah"
+            android:textSize="20sp"
+            android:textColor="@color/clay_text"
+            android:background="@drawable/bg_clay_button_green"
+            android:contentDescription="Hukum Qalqalah. Ketuk dua kali untuk mendengarkan materi Qalqalah." />
+
+    </LinearLayout>
+</ScrollView>

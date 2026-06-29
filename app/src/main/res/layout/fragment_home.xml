@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gray_light"
+    android:fitsSystemWindows="true">
+
+    <!-- Header Section -->
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent" android:elevation="8dp"
+        android:fitsSystemWindows="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="160dp"
+            android:background="@drawable/bg_header"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="24dp"
+            app:layout_scrollFlags="scroll|enterAlways">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="NgajiVoice"
+                android:textAlignment="center"
+                android:textColor="@color/clay_text"
+                android:textSize="32sp"
+                android:textStyle="bold" android:stateListAnimator="@null"
+                android:contentDescription="Aplikasi Ngaji Voice."
+                android:focusable="true"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Belajar Al-Qur'an Lebih Mudah"
+                android:textAlignment="center"
+                android:textColor="@color/clay_text"
+                android:textSize="16sp"
+                android:layout_marginTop="8dp"
+                android:alpha="0.9"
+                android:contentDescription="Belajar Al-Qur'an Lebih Mudah. Usap ke kanan untuk opsi menu."
+                android:focusable="true"/>
+        </LinearLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingTop="16dp"
+        android:paddingBottom="80dp"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Materi Pembelajaran"
+                android:textColor="@color/clay_text"
+                android:textSize="18sp"
+                android:textStyle="bold" android:stateListAnimator="@null"
+                android:layout_marginBottom="12dp"
+                android:layout_marginTop="8dp"
+                android:focusable="true"
+                android:contentDescription="Bagian Materi Pembelajaran" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_hijaiyah"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="85dp"
+                android:layout_marginBottom="12dp"
+                android:text="Belajar Huruf Hijaiyah"
+                android:textSize="18sp"
+                android:textColor="@color/clay_text"
+                android:textStyle="bold" android:stateListAnimator="@null"
+                android:background="@drawable/bg_clay_button_green" android:elevation="8dp"
+                android:contentDescription="Tombol Belajar Huruf Hijaiyah. Ketuk dua kali untuk masuk ke materi." />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_iqra"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="85dp"
+                android:layout_marginBottom="12dp"
+                android:text="Belajar Iqra"
+                android:textSize="18sp"
+                android:textColor="@color/clay_text"
+                android:textStyle="bold" android:stateListAnimator="@null"
+                android:background="@drawable/bg_clay_button_green" android:elevation="8dp"
+                android:contentDescription="Tombol Belajar Iqra. Ketuk dua kali untuk masuk ke materi Iqra." />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_tajwid"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="85dp"
+                android:layout_marginBottom="24dp"
+                android:text="Belajar Tajwid"
+                android:textSize="18sp"
+                android:textColor="@color/clay_text"
+                android:textStyle="bold" android:stateListAnimator="@null"
+                android:background="@drawable/bg_clay_button_green" android:elevation="8dp"
+                android:contentDescription="Tombol Belajar Tajwid. Ketuk dua kali untuk masuk ke materi tajwid." />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Latihan &amp; Evaluasi"
+                android:textColor="@color/clay_text"
+                android:textSize="18sp"
+                android:textStyle="bold" android:stateListAnimator="@null"
+                android:layout_marginBottom="12dp"
+                android:focusable="true"
+                android:contentDescription="Bagian Latihan dan Evaluasi" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_latihan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="85dp"
+                android:layout_marginBottom="12dp"
+                android:text="Latihan Membaca"
+                android:textSize="18sp"
+                android:textColor="@color/clay_text"
+                android:textStyle="bold" android:stateListAnimator="@null"
+                android:background="@drawable/bg_clay_button_yellow" android:elevation="8dp"
+                android:contentDescription="Tombol Latihan Membaca dengan Pengenalan Suara." />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_hafalan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="85dp"
+                android:layout_marginBottom="12dp"
+                android:text="Hafalan Surah Pendek"
+                android:textSize="18sp"
+                android:textColor="@color/clay_text"
+                android:textStyle="bold" android:stateListAnimator="@null"
+                android:background="@drawable/bg_clay_button_green" android:elevation="8dp"
+                android:contentDescription="Tombol Hafalan Surah Pendek." />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_evaluasi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="85dp"
+                android:layout_marginBottom="24dp"
+                android:text="Evaluasi"
+                android:textSize="18sp"
+                android:textColor="@color/clay_text"
+                android:textStyle="bold" android:stateListAnimator="@null"
+                android:background="@drawable/bg_clay_button_yellow" android:elevation="8dp"
+                android:contentDescription="Tombol Evaluasi untuk menguji kemampuan Anda." />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Menu Lainnya"
+                android:textColor="@color/clay_text"
+                android:textSize="18sp"
+                android:textStyle="bold" android:stateListAnimator="@null"
+                android:layout_marginBottom="12dp"
+                android:focusable="true"
+                android:contentDescription="Bagian Menu Lainnya" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_progres"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="75dp"
+                android:layout_marginBottom="12dp"
+                android:text="Progres Belajar"
+                android:textSize="16sp"
+                android:textColor="@color/clay_text"
+                android:textStyle="bold" android:stateListAnimator="@null"
+                app:backgroundTint="@color/white"
+                app:strokeColor="@color/gray"
+                app:strokeWidth="1dp" android:elevation="8dp"
+                android:contentDescription="Tombol Progres Belajar." />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_pengaturan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="75dp"
+                android:layout_marginBottom="12dp"
+                android:text="Pengaturan"
+                android:textSize="16sp"
+                android:textColor="@color/clay_text"
+                android:textStyle="bold" android:stateListAnimator="@null"
+                app:backgroundTint="@color/white"
+                app:strokeColor="@color/gray"
+                app:strokeWidth="1dp" android:elevation="8dp"
+                android:contentDescription="Tombol Pengaturan." />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_tentang"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="75dp"
+                android:layout_marginBottom="24dp"
+                android:text="Tentang Aplikasi"
+                android:textSize="16sp"
+                android:textColor="@color/clay_text"
+                android:textStyle="bold" android:stateListAnimator="@null"
+                app:backgroundTint="@color/white"
+                app:strokeColor="@color/gray"
+                app:strokeWidth="1dp" android:elevation="8dp"
+                android:contentDescription="Tombol Tentang Aplikasi." />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="© Amar Abdillah"
+                android:textAlignment="center"
+                android:textColor="@color/gray"
+                android:textSize="14sp"
+                android:layout_marginBottom="16dp"
+                android:contentDescription="Hak Cipta 2030 Ngaji Voice oleh Amar Abdillah."
+                android:focusable="true"/>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

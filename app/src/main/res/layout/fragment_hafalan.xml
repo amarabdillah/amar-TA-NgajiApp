@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/clay_bg_main"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hafalan Surah Pendek"
+            android:textAlignment="center"
+            android:textColor="@color/clay_text"
+            android:textSize="28sp"
+            android:textStyle="bold" android:stateListAnimator="@null"
+            android:layout_marginBottom="32dp"
+            android:contentDescription="Halaman Hafalan Surah Pendek. Pilih surah yang ingin Anda hafal di bawah ini."
+            android:focusable="true"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_surah_alfatihah"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginBottom="16dp"
+            android:text="Surah Al-Fatihah"
+            android:textSize="20sp"
+            android:textColor="@color/clay_text"
+            android:background="@drawable/bg_clay_button_green"
+            android:contentDescription="Surah Al-Fatihah. Ketuk dua kali untuk menghafal." />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_surah_alikhlas"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginBottom="16dp"
+            android:text="Surah Al-Ikhlas"
+            android:textSize="20sp"
+            android:textColor="@color/clay_text"
+            android:background="@drawable/bg_clay_button_green"
+            android:contentDescription="Surah Al-Ikhlas. Ketuk dua kali untuk menghafal." />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_surah_alfalaq"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginBottom="16dp"
+            android:text="Surah Al-Falaq"
+            android:textSize="20sp"
+            android:textColor="@color/clay_text"
+            android:background="@drawable/bg_clay_button_green"
+            android:contentDescription="Surah Al-Falaq. Ketuk dua kali untuk menghafal." />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_surah_annas"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginBottom="16dp"
+            android:text="Surah An-Nas"
+            android:textSize="20sp"
+            android:textColor="@color/clay_text"
+            android:background="@drawable/bg_clay_button_green"
+            android:contentDescription="Surah An-Nas. Ketuk dua kali untuk menghafal." />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_surah_alkautsar"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginBottom="16dp"
+            android:text="Surah Al-Kautsar"
+            android:textSize="20sp"
+            android:textColor="@color/clay_text"
+            android:background="@drawable/bg_clay_button_green"
+            android:contentDescription="Surah Al-Kautsar. Ketuk dua kali untuk menghafal." />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_surah_alasr"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginBottom="32dp"
+            android:text="Surah Al-'Asr"
+            android:textSize="20sp"
+            android:textColor="@color/clay_text"
+            android:background="@drawable/bg_clay_button_green"
+            android:contentDescription="Surah Al-Asr. Ketuk dua kali untuk menghafal." />
+
+    </LinearLayout>
+</ScrollView>

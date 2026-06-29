@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Bottom Dark Shadow -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="32dp" />
+            <solid android:color="@color/clay_yellow_shadow" />
+        </shape>
+    </item>
+    
+    <!-- Top Light Highlight -->
+    <item android:bottom="8dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="32dp" />
+            <solid android:color="@color/clay_yellow_highlight" />
+        </shape>
+    </item>
+
+    <!-- Main Base Color -->
+    <item android:bottom="8dp" android:top="4dp" android:left="3dp" android:right="3dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="32dp" />
+            <solid android:color="@color/clay_yellow_base" />
+        </shape>
+    </item>
+</layer-list>

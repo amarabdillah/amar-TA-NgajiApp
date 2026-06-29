@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="id.amar.ngajiaapp.ui.home.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+        
+        <action
+            android:id="@+id/action_homeFragment_to_hurufHijaiyahFragment"
+            app:destination="@id/hurufHijaiyahFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_iqraFragment"
+            app:destination="@id/iqraFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_tajwidFragment"
+            app:destination="@id/tajwidFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_latihanFragment"
+            app:destination="@id/latihanFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_hafalanFragment"
+            app:destination="@id/hafalanFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_evaluasiFragment"
+            app:destination="@id/evaluasiFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_progresFragment"
+            app:destination="@id/progresFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_pengaturanFragment"
+            app:destination="@id/pengaturanFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_tentangFragment"
+            app:destination="@id/tentangFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/hurufHijaiyahFragment"
+        android:name="id.amar.ngajiaapp.ui.hijaiyah.HurufHijaiyahFragment"
+        android:label="Huruf Hijaiyah"
+        tools:layout="@layout/fragment_huruf_hijaiyah" />
+    <fragment
+        android:id="@+id/iqraFragment"
+        android:name="id.amar.ngajiaapp.ui.iqra.IqraFragment"
+        android:label="Belajar Iqra"
+        tools:layout="@layout/fragment_iqra">
+        <action
+            android:id="@+id/action_iqraFragment_to_iqraDetailFragment"
+            app:destination="@id/iqraDetailFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/tajwidFragment"
+        android:name="id.amar.ngajiaapp.ui.tajwid.TajwidFragment"
+        android:label="Belajar Tajwid"
+        tools:layout="@layout/fragment_tajwid" />
+    <fragment
+        android:id="@+id/latihanFragment"
+        android:name="id.amar.ngajiaapp.ui.latihan.LatihanMembacaFragment"
+        android:label="Latihan Membaca"
+        tools:layout="@layout/fragment_latihan" />
+    <fragment
+        android:id="@+id/hafalanFragment"
+        android:name="id.amar.ngajiaapp.ui.hafalan.HafalanFragment"
+        android:label="Hafalan Surah Pendek"
+        tools:layout="@layout/fragment_hafalan">
+        <action
+            android:id="@+id/action_hafalanFragment_to_setorHafalanFragment"
+            app:destination="@id/setorHafalanFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/evaluasiFragment"
+        android:name="id.amar.ngajiaapp.ui.evaluasi.EvaluasiFragment"
+        android:label="Evaluasi" />
+    <fragment
+        android:id="@+id/progresFragment"
+        android:name="id.amar.ngajiaapp.ui.progres.ProgresFragment"
+        android:label="Progres Belajar" />
+    <fragment
+        android:id="@+id/pengaturanFragment"
+        android:name="id.amar.ngajiaapp.ui.pengaturan.PengaturanFragment"
+        android:label="Pengaturan" />
+    <fragment
+        android:id="@+id/tentangFragment"
+        android:name="id.amar.ngajiaapp.ui.tentang.TentangFragment"
+        android:label="Tentang Aplikasi" />
+    <fragment
+        android:id="@+id/iqraDetailFragment"
+        android:name="id.amar.ngajiaapp.ui.iqra.IqraDetailFragment"
+        android:label="Detail Materi Iqra"
+        tools:layout="@layout/fragment_iqra_detail">
+        <argument
+            android:name="jilid"
+            app:argType="integer"
+            android:defaultValue="1" />
+    </fragment>
+    <fragment
+        android:id="@+id/setorHafalanFragment"
+        android:name="id.amar.ngajiaapp.ui.hafalan.SetorHafalanFragment"
+        android:label="Setor Hafalan"
+        tools:layout="@layout/fragment_setor_hafalan">
+        <argument
+            android:name="surahName"
+            app:argType="string"
+            android:defaultValue="Al-Fatihah" />
+    </fragment>
+</navigation>

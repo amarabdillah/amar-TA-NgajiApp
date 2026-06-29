@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/clay_bg_main"
+    android:fitsSystemWindows="true">
+
+    <!-- Container Mulai Ujian -->
+    <LinearLayout
+        android:id="@+id/layout_mulai"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center"
+        android:visibility="visible">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Evaluasi Pembelajaran"
+            android:textAlignment="center"
+            android:textColor="@color/clay_text"
+            android:textSize="32sp"
+            android:textStyle="bold" android:stateListAnimator="@null"
+            android:layout_marginBottom="24dp"
+            android:contentDescription="Halaman Evaluasi Pembelajaran."
+            android:focusable="true"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Uji pemahaman Anda dengan menjawab pertanyaan Benar atau Salah."
+            android:textAlignment="center"
+            android:textColor="@color/gray"
+            android:textSize="18sp"
+            android:layout_marginBottom="48dp"
+            android:focusable="true"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_mulai_ujian"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="120dp"
+            android:text="Mulai Ujian"
+            android:textSize="28sp"
+            android:textColor="@color/clay_text"
+            android:textStyle="bold" android:stateListAnimator="@null"
+            android:background="@drawable/bg_clay_button_green" android:elevation="8dp"
+            android:contentDescription="Tombol Mulai Ujian. Ketuk dua kali untuk memulai." />
+    </LinearLayout>
+
+    <!-- Container Kuis Interaktif -->
+    <LinearLayout
+        android:id="@+id/layout_kuis"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tv_progress_soal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Soal 1 dari 5"
+            android:textAlignment="center"
+            android:textColor="@color/gray"
+            android:textSize="18sp"
+            android:layout_marginBottom="16dp"
+            android:layout_marginTop="16dp"
+            android:focusable="true"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_ulangi_pertanyaan"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginBottom="16dp"
+            android:text="Ulangi Pertanyaan"
+            android:textSize="24sp"
+            android:textColor="@color/clay_text"
+            android:textStyle="bold" android:stateListAnimator="@null"
+            android:background="@drawable/bg_clay_button_yellow" android:elevation="8dp"
+            android:contentDescription="Tombol Ulangi Pertanyaan. Ketuk dua kali untuk mendengar soal lagi." />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="2"
+            android:orientation="horizontal">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_benar"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="16dp"
+                android:text="BENAR"
+                android:textSize="28sp"
+                android:textColor="@color/clay_text"
+                android:textStyle="bold" android:stateListAnimator="@null"
+                android:background="@drawable/bg_clay_button_green" android:elevation="8dp"
+                android:contentDescription="Tombol Jawaban Benar." />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_salah"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="match_parent"
+                android:layout_marginStart="8dp"
+                android:layout_marginBottom="16dp"
+                android:text="SALAH"
+                android:textSize="28sp"
+                android:textColor="@color/clay_text"
+                android:textStyle="bold" android:stateListAnimator="@null"
+                android:background="@drawable/bg_clay_button_red" android:elevation="8dp"
+                android:contentDescription="Tombol Jawaban Salah." />
+
+        </LinearLayout>
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/clay_bg_main"
+    android:fitsSystemWindows="true">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:paddingBottom="80dp"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pengaturan Aplikasi"
+                android:textAlignment="center"
+                android:textColor="@color/clay_text"
+                android:textSize="32sp"
+                android:textStyle="bold" android:stateListAnimator="@null"
+                android:layout_marginBottom="32dp"
+                android:contentDescription="Halaman Pengaturan Aplikasi."
+                android:focusable="true"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Aplikasi ini telah terintegrasi penuh dengan pengaturan aksesibilitas sistem (TalkBack). Anda dapat menyesuaikan volume dan kecepatan suara langsung dari pengaturan volume ponsel Anda."
+                android:textAlignment="center"
+                android:textColor="@color/gray"
+                android:textSize="18sp"
+                android:layout_marginBottom="48dp"
+                android:focusable="true"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_cek_suara"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="120dp"
+                android:text="Cek Volume Suara"
+                android:textSize="28sp"
+                android:textColor="@color/clay_text"
+                android:textStyle="bold" android:stateListAnimator="@null"
+                android:background="@drawable/bg_clay_button_green" android:elevation="8dp"
+                android:contentDescription="Tombol Cek Volume Suara. Ketuk dua kali untuk mendengarkan tes suara." />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

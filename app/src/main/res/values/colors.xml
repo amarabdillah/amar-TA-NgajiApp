@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_dark">#004D40</color>
+    <color name="green_light">#00796B</color>
+    <color name="gold">#FFB300</color>
+    <color name="gold_dark">#FF8F00</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#212121</color>
+    <color name="gray">#9E9E9E</color>
+    <color name="gray_light">#F5F7F8</color>
+    
+    <!-- Claymorphism Palette -->
+    <color name="clay_bg_main">#F0F4F8</color>
+    <color name="clay_text">#1E293B</color>
+
+    <color name="clay_green_base">#4ADE80</color>
+    <color name="clay_green_shadow">#16A34A</color>
+    <color name="clay_green_highlight">#86EFAC</color>
+
+    <color name="clay_yellow_base">#FBBF24</color>
+    <color name="clay_yellow_shadow">#D97706</color>
+    <color name="clay_yellow_highlight">#FDE047</color>
+
+    <color name="clay_red_base">#F87171</color>
+    <color name="clay_red_shadow">#DC2626</color>
+    <color name="clay_red_highlight">#FCA5A5</color>
+    
+    <color name="clay_card_base">#FFFFFF</color>
+    <color name="clay_card_shadow">#CBD5E1</color>
+</resources>
